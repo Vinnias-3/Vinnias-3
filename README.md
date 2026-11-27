@@ -1,107 +1,85 @@
-# 🛡️ Vinnias Mbuthia — Cybersecurity Expert & Full-Stack Developer
+<div align="center">
 
-**Kenya Government Red Team Operator | Parrot OS Specialist | Builder of Secure Systems**
+<!-- Animated Greeting -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=System.out.println(%22Hello+World%22);;Cybersecurity+Expert;Red+Team+Operator;Full-Stack+Developer;Parrot+OS+Specialist" alt="Typing SVG" />
 
-📍 Kahawa Garrison, Kenya  
-📧 techglobal824@gmail.com  
-🌐 [vinnius-portfolio.vercel.app](https://vinnius-portfolio-4bcd.vercel.app/)
+<br>
 
----
-
-## 🎯 About Me
-
-I am a certified cybersecurity expert and developer working with the **Kenya Government Cybersecurity Division**. My daily work involves:
-
-- 🔴 **Red Team Operations** — Simulating real-world attacks to defend critical government infrastructure
-- 🛡️ **Malware Analysis** — Reverse-engineering threats and building detection systems
-- 🔍 **Data Recovery & Forensics** — Recovering evidence from compromised systems
-- 💻 **Full-Stack Development** — Building secure applications across 6+ programming languages
+<!-- Profile Views & Followers -->
+<img src="https://komarev.com/ghpvc/?username=Vinnias-3&label=Profile%20Views&color=00ff00&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/Vinnias-3?label=Followers&style=for-the-badge&color=00ff00" alt="Followers" />
 
 ---
 
-## 🛠️ Technical Arsenal
+### 🛡️ Vinnias Mbuthia
+**Kenya Government Red Team Operator | Builder of Secure Systems**
 
-### Languages
-![Python](https://img.shields.io/badge/Python-Expert-3776AB?logo=python)
-![Java](https://img.shields.io/badge/Java-Pro-ED8B00?logo=java)
-![C#](https://img.shields.io/badge/C%23-.NET-239120?logo=c-sharp)
-![C](https://img.shields.io/badge/C-Low_Level-555555?logo=c)
-![C++](https://img.shields.io/badge/C++-Systems-00599C?logo=c%2B%2B)
-![JavaScript](https://img.shields.io/badge/JavaScript-Full_Stack-F7DF1E?logo=javascript)
-![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?logo=gnu-bash)
+📍 Kahawa Garrison, Kenya • 📧 techglobal824@gmail.com • 🌐 [My Portfolio](https://vinnius-portfolio-4bcd.vercel.app/)
 
-### Cybersecurity
-![Parrot OS](https://img.shields.io/badge/Parrot_OS-Primary-00D4FF)
-![Metasploit](https://img.shields.io/badge/Metasploit-Framework-00A1E4)
-![Wireshark](https://img.shields.io/badge/Wireshark-Analysis-1679A7)
-![Nmap](https://img.shields.io/badge/Nmap-Scanning-004B93)
-
-### Tools & Frameworks
-![Git](https://img.shields.io/badge/Git-VC-F05032?logo=git)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker)
-![Electron](https://img.shields.io/badge/Electron-Desktop-47848F?logo=electron)
-![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js)
-![.NET](https://img.shields.io/badge/.NET-Core-512BD4?logo=.net)
+</div>
 
 ---
 
-## 🚀 Featured Projects
+### 👨‍💻 `whoami`
 
-### 🔴 Red Team & Cybersecurity
-| Project | Description | Tech |
-|---------|-------------|------|
-| [DuckyGen](https://github.com/Vinnias-3/DuckyGen) | USB Rubber Ducky Payload Generator | C# .NET 8 |
-| [GhostShell](https://github.com/Vinnias-3/GhostShell) | Privacy Browser with Tor & Recon Engine | Electron/Node.js |
-| [Bravin Recovery](https://github.com/Vinnias-3/Bravin-Recovery) | Cross-Platform Data Recovery Tool | Python/Tkinter |
+```bash
+┌──(vinnias㉿kahawa-garrison)-[~]
+└─$ cat mission.txt
 
-### 🛡️ Security Tools
-| Project | Description | Tech |
-|---------|-------------|------|
-| [SecureVault](https://github.com/Vinnias-3/SecureVault) | AES-256 Encrypted Password Manager | Java |
-| [AndroRAT](https://github.com/Vinnias-3/AndroRAT) | Android Remote Administration Tool | Python |
-| [EagleEyeVault](https://github.com/Vinnias-3/EagleEyeVault) | Secure Storage System | Python |
+[+] Role: Cybersecurity Expert & Full-Stack Developer
+[+] Agency: Kenya Government Cybersecurity Division
+[+] Focus: Red Team Operations, Malware Analysis, Data Forensics
+[+] Philosophy: "I don't just break things — I build them stronger."
+[+] Available for: PenTesting, Security Audits, Secure Development
 
-### 📚 Educational & Community
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Math AI Solver](https://github.com/Vinnias-3/math-ai-solver) | Universal Math Solver (14 fields) | Python |
-| [Fun Python Tools](https://github.com/Vinnias-3/fun-python-tools) | Chemistry Lab, Periodic Table, Text-to-Speech | Python |
+🛠️ Technical Arsenal
+<div align="center">
+Languages
 
----
 
-## 📊 GitHub Stats
+<img src="https://skillicons.dev/icons?i=python,java,cs,cpp,c,js,bash" alt="Languages" />
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vinnias-3&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vinnias-3&layout=compact&theme=radical)
+Cybersecurity & OS
 
----
 
-## 🎓 Education & Certifications
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github" alt="Cybersecurity" />
 
-- **BSc Computer Science** — Murang'a University of Technology
-- **Certified Cybersecurity Professional** — Kenya Government Cybersecurity Division
-- **Red Team Operator** — Government-Approved Cyber Lab, Kahawa Garrison
 
----
+(Specializing in Parrot OS, Metasploit, Wireshark, Nmap)
 
-## 💼 Available For
+Tools & Frameworks
 
-- 🔴 Penetration Testing & Red Team Engagements
-- 🛡️ Security Audits & Vulnerability Assessments
-- 💻 Secure Software Development (Python, Java, C#, C++)
-- 📚 Cybersecurity Training & Workshops
-- 🤝 Government & Enterprise Security Consulting
 
----
+<img src="https://skillicons.dev/icons?i=docker,electron,nodejs,dotnet,git,vscode" alt="Tools" />
 
-## 📫 Contact
+</div>
 
-- 📧 Email: techglobal824@gmail.com
-- 📱 Phone: +254 748 702 891
-- 🌐 Portfolio: [vinnius-portfolio.vercel.app](https://vinnius-portfolio-4bcd.vercel.app/)
+🚀 Featured Projects
+<div align="center"><a href="https://github.com/Vinnias-3/DuckyGen"> <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Vinnias-3&repo=DuckyGen&theme=radical&hide_border=true&title_color=00ff00" /> </a> <a href="https://github.com/Vinnias-3/GhostShell"> <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Vinnias-3&repo=GhostShell&theme=radical&hide_border=true&title_color=00ff00" /> </a> <br><br> <a href="https://github.com/Vinnias-3/SecureVault"> <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Vinnias-3&repo=SecureVault&theme=radical&hide_border=true&title_color=00ff00" /> </a> <a href="https://github.com/Vinnias-3/Bravin-Recovery"> <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Vinnias-3&repo=Bravin-Recovery&theme=radical&hide_border=true&title_color=00ff00" /> </a></div>
 
----
+📊 GitHub Statistics
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Vinnias-3&show_icons=true&theme=radical&hide_border=true&title_color=00ff00&icon_color=00ff00" alt="GitHub Stats" width="48%" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vinnias-3&theme=radical&hide_border=true&stroke=00ff00&ring=00ff00&fire=00ff00" alt="GitHub Streak" width="48%" />
 
-> *"I don't just break things — I build them stronger."*
 
-<p align="center">🇰🇪 Built with passion in Kenya</p>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinnias-3&layout=compact&theme=radical&hide_border=true&title_color=00ff00" alt="Top Languages" width="60%" /></div>
+
+🎓 Education & Certifications
+BSc Computer Science — Murang'a University of Technology
+
+Certified Cybersecurity Professional — Kenya Government Cybersecurity Division
+
+Red Team Operator — Government-Approved Cyber Lab, Kahawa Garrison
+
+<div align="center">
+
+🤝 Connect With Me
+<a href="mailto:techglobal824@gmail.com"> <img src="https://img.shields.io/badge/Email-techglobal824%40gmail.com-red?style=for-the-badge&logo=gmail" alt="Email" /> </a> <a href="https://vinnius-portfolio-4bcd.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-View_Now-00ff00?style=for-the-badge&logo=vercel" alt="Portfolio" /> </a> <a href="https://github.com/Vinnias-3"> <img src="https://img.shields.io/badge/GitHub-Vinnias--3-black?style=for-the-badge&logo=github" alt="GitHub" /> </a>
+
+
+
+"I don't just break things — I build them stronger."
+
+🇰🇪 Built with passion in Kenya 🇰🇪
+
+</div> ```
